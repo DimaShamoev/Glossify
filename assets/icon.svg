@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#4049c4"/>
+  <!-- the translation bubble -->
+  <path d="M28 14h72a12 12 0 0 1 12 12v36a12 12 0 0 1-12 12H78L64 90 50 74H28a12 12 0 0 1-12-12V26a12 12 0 0 1 12-12z" fill="#fff"/>
+  <rect x="32" y="30" width="64" height="11" rx="5.5" fill="#4049c4"/>
+  <rect x="32" y="50" width="42" height="11" rx="5.5" fill="#4049c4"/>
+  <!-- the highlighted word -->
+  <rect x="24" y="98" width="80" height="17" rx="8.5" fill="#ffd54a"/>
+</svg>

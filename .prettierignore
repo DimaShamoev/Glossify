@@ -1,0 +1,6 @@
+.output
+.wxt
+node_modules
+spike
+test-results
+package-lock.json
